@@ -1,0 +1,40 @@
+# ChiefMusic
+
+> 🎵 ChiefMusic：极简拟物风 macOS 原生音乐播放器，本地音频播放与 LRC 歌词同步、ACE-Step AI 音乐生成、分享卡片与 7 天试用授权，SwiftUI 构建。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/ChiefMusic
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-31
+
+## 这是什么
+
+A minimalist neumorphic music player for macOS with AI music generation.
+Minimalist neumorphism soft UI — warm gray tones, subtle shadows, clean typography.
+
+## 内容目录
+
+- Features
+- Design
+- Setup
+- Architecture
+- API Integration
+- License & Activation
+- Requirements
+
+## 关键事实
+
+- 名称：ChiefMusic
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-31
+- 仓库：https://github.com/AIPMAndy/ChiefMusic
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/ChiefMusic/blob/main/llms.txt)
