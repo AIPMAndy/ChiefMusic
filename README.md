@@ -73,7 +73,7 @@ Uses ACE-Step API for AI music generation. Set your API key in the Create tab's 
 
 ## License & Activation
 
-ChiefMusic includes a 7-day free trial. For activation codes and licensing information, see [LICENSE_GUIDE.md](LICENSE_GUIDE.md).
+ChiefMusic includes a 7-day free trial. For activation codes and licensing information, see [the installation and activation guide](Release/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md).
 
 Generate activation codes:
 ```bash
