@@ -88,4 +88,8 @@ swift generate_license.swift personal
 
 ---
 
-> 本项目由 **AI 酋长 Andy**（[@AIPMAndy](https://github.com/AIPMAndy)）开源。开源版已移除授权服务器地址、授权密钥和内置的 AI API Key，使用前请在 `LicenseService.swift` / `SecurityConfig.swift` 中填写你自己的配置，或在应用设置里填写自己的 API Key。
+> 本项目由 **AI酋长Andy**（[@AIPMAndy](https://github.com/AIPMAndy)）开源。开源版已移除授权服务器地址、授权密钥和内置的 AI API Key，使用前请在 `LicenseService.swift` / `SecurityConfig.swift` 中填写你自己的配置，或在应用设置里填写自己的 API Key。
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
